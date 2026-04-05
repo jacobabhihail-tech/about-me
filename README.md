@@ -86,10 +86,6 @@
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jacobabhihail-tech&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jacobabhihail-tech)
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=jacobabhihail-tech)
 
 ---
